@@ -1,18 +1,10 @@
-# Local tasks
+# Issues
 
-**What this is:** the append-only task queue for this repository.
+Store ideas and issue backups here as Markdown files named `<rank>-<slug>.md`.
+Keep the matching `.md` while a GitHub issue is open; when starting work, create
+the GitHub issue from it. The work PR references the issue (`Closes #N`) and
+deletes the `.md` in the same diff. Merge completes the task; git history keeps
+the backup. If a PR fails or is abandoned, keep the file.
 
-A task is one JSON file. The file is the task. No creator, platform, status, or
-sync metadata.
-
-The schema and template in this directory are authoritative for this
-repository. The canonical lifecycle and cross-repository standards live in
-`organization-oss/yaml` under `docs/issues/`.
-
-- Filename: `<rank>-<slug>.json`; one to six fractional digits, no trailing zero.
-- Rank: `3.x` bug, `2.x` documentation or chore, `1.x` feature or refactor.
-  Higher fraction = more important.
-- Pick the highest-ranked task; open one work PR.
-- The PR deletes the task file; merge completes the task.
-- A failed attempt appends to `attempts` and keeps the file.
-- Keep limits small: `max_commits` at most 5, `max_file_changes` at most 4.
+Rules and template:
+https://github.com/organization-oss/.github/tree/main/templates/base/docs/issues
