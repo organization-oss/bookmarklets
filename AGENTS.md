@@ -1,7 +1,7 @@
 # Agent contract
 
 Shared base:
-https://github.com/organization-oss/.github/blob/main/templates/base/AGENTS.md
+https://github.com/organization-oss/.github/blob/main/docs/agents-contract.md
 
 Browser rules:
 https://github.com/organization-oss/.github/blob/main/templates/browser/AGENTS.md
